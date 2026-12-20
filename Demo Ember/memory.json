@@ -1,0 +1,122 @@
+{
+  "tab_cards": [],
+  "journal_entries": [],
+  "conversation_log": [
+    {
+      "id": "tab_20260901_214031_797118",
+      "date": "2026-09-01",
+      "user": "hello",
+      "ember": "Hi. 💛 How are you?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_214313_006180",
+      "date": "2026-09-01",
+      "user": "hello",
+      "ember": "Hey. How are you doing?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215355_803910",
+      "date": "2026-09-01",
+      "user": "hey",
+      "ember": "Hi. 💛 How are you?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215358_895902",
+      "date": "2026-09-01",
+      "user": "good",
+      "ember": "That’s good. 💛 What are you up to today?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215414_966338",
+      "date": "2026-09-01",
+      "user": "rough day honestly",
+      "ember": "That sounds heavy. 💛 Want to talk about what made it rough?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215423_112336",
+      "date": "2026-09-01",
+      "user": "coding",
+      "ember": "I’m here. 💛 What part of the day hit the hardest?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215439_581881",
+      "date": "2026-09-01",
+      "user": "coding again today",
+      "ember": "Coding keeps showing up here. 💛 Is it the same issue, or a new one?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215452_391129",
+      "date": "2026-09-01",
+      "user": "lol yeah",
+      "ember": "Heh, yeah.",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215513_360092",
+      "date": "2026-09-01",
+      "user": "work stuff, mostly",
+      "ember": "Work… that sounds like a lot to be carrying.\n\nIs there more to it, or does that cover the main part?",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215549_136390",
+      "date": "2026-09-01",
+      "user": "fix the layout bug",
+      "ember": "Got it. 💛 We’ll turn this into a tiny, doable plan.\n\n1) Outcome (one sentence)\n   → fix the layout bug\n2) Two to three micro-actions that move it forward\n3) Do the smallest one *now* (2–10 minutes)\n\nGive me your 2–3 next actions and I’ll choose the smallest ‘win’ step.",
+      "tag": "general"
+    },
+    {
+      "id": "tab_20260901_215609_877669",
+      "date": "2026-09-01",
+      "user": "asdfghjk",
+      "ember": "Mm, that tracks. No pressure to explain it perfectly.",
+      "tag": "general"
+    }
+  ],
+  "user_summary": {
+    "interests": [
+      "coding"
+    ],
+    "projects": [],
+    "struggles": [],
+    "preferences": []
+  },
+  "pattern_summary": {
+    "emotional_patterns": [],
+    "interaction_style": []
+  },
+  "state": {
+    "calm_mode": false,
+    "pending_route": null,
+    "pending_route_reason": "",
+    "pending_solve": null,
+    "last_tab_list": [],
+    "pending_social": null,
+    "pending_topic": null,
+    "current_focus": "rough_day",
+    "conversation_phase": "heavy",
+    "question_streak": 0,
+    "last_reply_shape": "support_only",
+    "last_user_openness": "closed",
+    "last_emotion_tone": "neutral",
+    "recent_reply_openers": [
+      "heh, yeah.",
+      "okay. 💛",
+      "work… that sounds like a lot to be carrying.",
+      "got it. 💛 we’re solving now.",
+      "got it. 💛 we’ll turn this into a tiny, doable plan.",
+      "mm, that tracks. no pressure to explain it perfectly."
+    ],
+    "emotional_weight": 1,
+    "active_role": "sentinel",
+    "preferred_depth": "adaptive",
+    "last_stabilize_flag": false
+  }
+}
